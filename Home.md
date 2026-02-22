@@ -1,16 +1,4 @@
 # Quickstart Guide
-Welcome to the ExcellentObjectiveSetup wiki! EOS enables rundown devs to setup and create extra objectives with more arbitrary definitions, but without needing an actual warden objective. If you have not used MTFO or mods with custom datablocks before, I recommend first following the [wiki's newbie guide](https://gtfo-modding.gitbook.io/wiki/guides/the-complete-newbie-guide) to learn how to set up your datablocks and create a dev environment.
+Welcome to the ExcellentObjectiveSetup wiki! EOS enables rundown devs to setup and create extra objectives with more arbitrary definitions, but without needing an actual warden objective. This mod is fork of Inas's ExtraObjectiveSetup.
 
-Before getting too deep into things, I suggest reading through the [datablocks page](https://gtfo-modding.gitbook.io/wiki/reference/datablocks) on the modding wiki as a refresher. If you ever have any simple questions, check the wiki first! I also strongly recommend changing the language mode of VSCode to "JSON With Comments" so that it doesn't complain about comments, and utilizing "Format Document" (Alt+Shift+F, or via right click context menu) when copy-pasting to auto-format your file!
-
-![lang mode](https://github.com/user-attachments/assets/97bf4f9b-0b09-4a3c-929d-d437052b49ac)\
-<img width="879" height="619" alt="image" src="https://github.com/user-attachments/assets/6bbae05c-9d23-4eab-8903-6f88a72e0959" />
-![format doc](https://github.com/user-attachments/assets/91cf8b9b-df25-420f-bc0e-9b460032a4d5)
-
-
-## Custom Files
-MTFO should create a folder called "Custom" in the same directory where you store your datablocks. If for some reason you do not see this folder, then create one named "Custom". Launch the game once with ARA installed. Afterwards, a subfolder in the Custom folder called "ExtraObjectiveSetup" and various other subfolders will auto-generate along with the following template file:
-
-LiveEdit and creating a new template file are enabled by default. More subfolders for additional modules will be added in the future. 
-
-## [Data]()
+WIKI WIP
