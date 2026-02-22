@@ -31,7 +31,8 @@ ID of your LevelLayout for the main objective, required. One file per layout.
 - Type: uint
 
 ## Definitions
-DimensionIndex Part of the global index... the dimension of the HSUActivator.
+**DimensionIndex**
+Part of the global index... the dimension of the HSUActivator.
 - Type: eDimensionIndex (enum)
 
 **Layer**
