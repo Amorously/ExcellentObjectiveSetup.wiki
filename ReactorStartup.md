@@ -187,7 +187,8 @@ Auto-complete the current reactor wave for the layer.
 ```
 
 # Localization Text
-Completely optional. If you add these blocks to your TextDB, don't change the Name field. Make sure to assign a unique PersistentID for each block.
+Completely optional. If you add these blocks to your TextDB, don't change the Name field. Make sure to assign a unique PersistentID for each block.\
+Otherwise, they will be internally generated but English-only. 
 ```json
 {
   "SkipLocalization": false,
