@@ -180,3 +180,120 @@ A list of warden events to execute when terminal uplink is started.
 **EventsOnComplete**\
 A list of warden events to execute when terminal uplink is completed.
 - Type: List[WardenObjectiveEventData]
+
+# Localization Text
+Completely optional. Add these blocks to your TextDB, but don't change the Name field. Make sure to assign a unique PersistentID for each block.
+```json
+{
+  "SkipLocalization": false,
+  "MachineTranslation": false,
+  "English": "Available uplink address for TERMINAL_{0}: {1}",
+  "Description": "",
+  "CharacterMetaData": 5,
+  "French": {
+    "Translation": "",
+    "ShouldTranslate": false
+  },
+  "Italian": {
+    "Translation": "",
+    "ShouldTranslate": false
+  },
+  "German": {
+    "Translation": "",
+    "ShouldTranslate": false
+  },
+  "Spanish": {
+    "Translation": "",
+    "ShouldTranslate": false
+  },
+  "Russian": {
+    "Translation": "",
+    "ShouldTranslate": false
+  },
+  "Portuguese_Brazil": {
+    "Translation": "",
+    "ShouldTranslate": false
+  },
+  "Polish": {
+    "Translation": "",
+    "ShouldTranslate": false
+  },
+  "Japanese": {
+    "Translation": "",
+    "ShouldTranslate": false
+  },
+  "Korean": {
+    "Translation": "",
+    "ShouldTranslate": false
+  },
+  "Chinese_Traditional": {
+    "Translation": "",
+    "ShouldTranslate": false
+  },
+  "Chinese_Simplified": {
+    "Translation": "终端TERMINAL_{0}可用的UPLINK链路地址：{1}",
+    "ShouldTranslate": false
+  },
+  "ExportVersion": 1,
+  "ImportVersion": 1,
+  "name": "InGame.UplinkTerminal.UplinkAddrLog", 
+  "internalEnabled": true,
+  "persistentID": 0 
+},
+{
+  "SkipLocalization": false,
+  "MachineTranslation": false,
+  "English": "Uplink Verification: <color=orange>Security Scan</color> required to progress!!",
+  "Description": "",
+  "CharacterMetaData": 5,
+    "French": {
+    "Translation": "",
+    "ShouldTranslate": false
+  },
+  "Italian": {
+    "Translation": "",
+    "ShouldTranslate": false
+  },
+  "German": {
+    "Translation": "",
+    "ShouldTranslate": false
+  },
+  "Spanish": {
+    "Translation": "",
+    "ShouldTranslate": false
+  },
+  "Russian": {
+    "Translation": "",
+    "ShouldTranslate": false
+  },
+  "Portuguese_Brazil": {
+    "Translation": "",
+    "ShouldTranslate": false
+  },
+  "Polish": {
+    "Translation": "",
+    "ShouldTranslate": false
+  },
+  "Japanese": {
+    "Translation": "",
+    "ShouldTranslate": false
+  },
+  "Korean": {
+    "Translation": "",
+    "ShouldTranslate": false
+  },
+  "Chinese_Traditional": {
+    "Translation": "",
+    "ShouldTranslate": false
+  },
+  "Chinese_Simplified": {
+    "Translation": "上行链路验证：需要完成<color=orange>安全扫描</color>!!",
+    "ShouldTranslate": false
+  },
+  "ExportVersion": 1,
+  "ImportVersion": 1,
+  "name": "InGame.UplinkTerminal.ScanRequiredToProgress", 
+  "internalEnabled": true,
+  "persistentID": 0 
+}
+```
