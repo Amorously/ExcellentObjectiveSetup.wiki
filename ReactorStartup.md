@@ -193,10 +193,8 @@ Otherwise, they will be internally generated but English-only.
 {
   "SkipLocalization": false,
   "English": "REACTOR COOLING REQUIRED ({0}/{1})\nMANUAL OVERRIDE REQUIRED. USE COMMAND <color=orange>REACTOR_COOLDOWN</color> AT {2}",
-  "MaxCharacterLength": 0,
   "Description": "",
   "CharacterMetaData": 1,
-  "Mood": 0,
   "French": {
     "Translation": "",
     "ShouldTranslate": false
@@ -250,10 +248,8 @@ Otherwise, they will be internally generated but English-only.
 {
   "SkipLocalization": false,
   "English": "MAIN TERMINAL",
-  "MaxCharacterLength": 0,
   "Description": "",
   "CharacterMetaData": 1,
-  "Mood": 0,
   "French": {
     "Translation": "",
     "ShouldTranslate": false
@@ -307,10 +303,8 @@ Otherwise, they will be internally generated but English-only.
 {
   "SkipLocalization": false,
   "English": "Confirm Reactor Startup Cooling Protocol",
-  "MaxCharacterLength": 0,
   "Description": "",
   "CharacterMetaData": 1,
-  "Mood": 0,
   "French": {
     "Translation": "",
     "ShouldTranslate": false
@@ -364,10 +358,8 @@ Otherwise, they will be internally generated but English-only.
 {
   "SkipLocalization": false,
   "English": "<color=red>Reactor cooldown not ready, cannot initate cooldown</color>",
-  "MaxCharacterLength": 0,
   "Description": "",
   "CharacterMetaData": 1,
-  "Mood": 0,
   "French": {
     "Translation": "",
     "ShouldTranslate": false
@@ -421,10 +413,8 @@ Otherwise, they will be internally generated but English-only.
 {
   "SkipLocalization": false,
   "English": "<color=red>Incorrect terminal, cannot initate cooldown</color>",
-  "MaxCharacterLength": 0,
   "Description": "",
   "CharacterMetaData": 1,
-  "Mood": 0,
   "French": {
     "Translation": "",
     "ShouldTranslate": false
@@ -478,10 +468,8 @@ Otherwise, they will be internally generated but English-only.
 {
   "SkipLocalization": false,
   "English": "<color=orange>Reactor stage cooldown completed</color>",
-  "MaxCharacterLength": 0,
   "Description": "",
   "CharacterMetaData": 1,
-  "Mood": 0,
   "French": {
     "Translation": "",
     "ShouldTranslate": false
@@ -535,10 +523,8 @@ Otherwise, they will be internally generated but English-only.
 {
   "SkipLocalization": false,
   "English": "VERIFICATION ({0}/{1}).",
-  "MaxCharacterLength": 0,
   "Description": " {0} and {1} are numbers representing the amount of enemy waves left to do.",
   "CharacterMetaData": 1,
-  "Mood": 0,
   "French": {
     "Translation": "VÉRIFICATION ({0}/{1}).",
     "ShouldTranslate": false
@@ -592,10 +578,8 @@ Otherwise, they will be internally generated but English-only.
 {
   "SkipLocalization": false,
   "English": "SECURITY VERIFICATION REQUIRED. USE COMMAND <color=orange>REACTOR_VERIFY</color> AND FIND CODE ON <color=orange>{0}</color>.",
-  "MaxCharacterLength": 0,
   "Description": "{0} is terminal serial.",
   "CharacterMetaData": 1,
-  "Mood": 0,
   "French": {
     "Translation": "",
     "ShouldTranslate": false
