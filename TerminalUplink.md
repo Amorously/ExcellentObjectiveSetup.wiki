@@ -182,7 +182,8 @@ A list of warden events to execute when terminal uplink is completed.
 - Type: List[WardenObjectiveEventData]
 
 # Localization Text
-Completely optional. Add these blocks to your TextDB, but don't change the Name field. Make sure to assign a unique PersistentID for each block.
+Completely optional. If you add these blocks to your TextDB, don't change the Name field. Make sure to assign a unique PersistentID for each block.
+Otherwise, they will be internally generated but English-only.
 ```json
 {
   "SkipLocalization": false,
