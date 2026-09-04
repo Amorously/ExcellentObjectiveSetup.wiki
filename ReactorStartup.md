@@ -1,4 +1,4 @@
-Override reactor startup warden objectives and add extra features in geomorphs with a `LG_WardenObjective_Reactor` component.
+Override reactor startup warden objectives and add extra features in geomorphs with a `LG_WardenObjective_Reactor` component. Additionally, you can have more than 20 reactor waves.
 
 Unlike most other EOS features, a vanilla reactor startup warden objective is <u>required</u> for this module to function.
 
