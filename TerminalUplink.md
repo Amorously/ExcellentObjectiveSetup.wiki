@@ -1,4 +1,4 @@
-Setup normal and corrupted uplinks without a warden objective.
+Setup normal and corrupted uplinks without a warden objective. Additionally, the correct uplink code words are reshuffled on checkpoint reload.
 
 # Template
 ```json
