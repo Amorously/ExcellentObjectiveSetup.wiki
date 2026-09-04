@@ -10,7 +10,7 @@ The following is a list of the modules. For additional documentation on these mo
 
 # Modules
 ## [EOS Warden Events](https://github.com/Amorously/ExcellentObjectiveSetup/wiki/EOS-Warden-Events)
-List of EOS warden events.
+Warden event overview and additional events.
 
 ## [ActivateSmallHSU](https://github.com/Amorously/ExcellentObjectiveSetup/wiki/ActivateHSU)
 Setup HSU activators without a warden objective.
