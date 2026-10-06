@@ -27,7 +27,7 @@ Setup normal and corrupted uplinks without a warden objective. Additionally, the
         "InstanceIndex": 4294967295
       },
       "UseIPv6Addresses": false,
-      "HyphanateCodeWordPrefixes": false,
+      "HyphenateCodeWordPrefixes": false,
       "UseHardCodeWordPrefixes": false,
       "CodeWordLength": "Four",
       "CandidateWordsCount": 6,
@@ -109,7 +109,7 @@ If enabled, an IPv6 uplink address will be generated instead of the vanilla IPv4
 - Type: bool
 - Default: false
 
-**HyphanateCodeWordPrefixes**\
+**HyphenateCodeWordPrefixes**\
 If enabled, changes the formatting of the code word prefixes. For example:\
 Normal: `X01:HOPE - Y04:SOCK`\
 Hyphen: `X-01:HOPE | Y-04:SOCK`\
