@@ -10,6 +10,7 @@ Create custom counters, flag enums, or unique references which execute warden ev
       "StartingCount": 0,
       "MinCount": -2147483648,
       "MaxCount": 2147483647,
+      "IncrementOnPlayerDowned": false,
       "OnReached": [
         {
           "Count": -1,
@@ -46,6 +47,11 @@ The maximum value the counter can go to. If you try to increase, set, or jump th
 - Type: int
 - Default: 2147483648
 
+**IncrementOnPlayerDowned**\
+If true, this counter will increase by 1 every time a player goes down.
+- Type: bool
+- Default: false
+
 **OnReached**\
 Events to execute when the counter reaches a certain value. If the counter is increased/decreased by a large amount with the 'ChangeCounter' event, all OnReached events will be executed sequentially. An OnReached block can be run multiple times potentially if the ExecuteOnce field is false. Note: you can have multiple OnReached blocks with the same Count field value.
 
@@ -54,7 +60,8 @@ Value to execute warden events when the counter reaches the specified value.
 - Type: int
 
 **ExecuteOnce**\
-If set to true, this block's EventsOnReached will only be run once until reset on level redrop or checkpoint.
+If set to true, this block's EventsOnReached will only be run once until reset on level redrop or checkpoint.\
+Note: only 1024 ExecuteOnce entries can be network synced, per counter. Any over that limit will still be tracked but cannot sync.
 - Type: bool
 - Default: false
 
