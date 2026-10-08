@@ -23,7 +23,8 @@ Allows you to insert a cell into any power generator, reposition, and execute wa
         "z": 0
       },
       "RepositionCover": false,
-      "HideCover": false
+      "HideCover": false,
+      "ReassingSpawnNode": true
     }
   ]
 }
@@ -65,7 +66,8 @@ A list of warden events to execute when a power cell inserted into the generator
 - Type: List[WardenObjectiveEventData]
 
 **Position/Rotation**\
-If not zero, override the location of the generator. (Note: if you try to reposition the generator into a different area than the one that it spawned in, it will be culled and become invisible. For now, make sure you only reposition the generator within its current spawn area.)
+If not zero, override the location of the generator.
+- Type: Vector3
 
 **RepositionCover**\
 If the generator spawned with a cover, reposition the cover as well. Example: the mining or service cover.
@@ -76,3 +78,9 @@ If the generator spawned with a cover, reposition the cover as well. Example: th
 If the generator spawned with a cover, disable the cover GameObjects.
 - Type: bool
 - Default: false
+
+**ReassignSpawnNode**\
+If true, if the generator is positioned outside of its original spawn area, set the parent transform and spawn node to the area at the new position. This will make the generator become visible and not cull while in its new area. Listing, querying, and pinging the generator will properly reflect the new area and position. (You can move the generator into another zone, but it is not recommended.)\
+Note: if the generator spawned with a cover, the cover GameObjects will *not* be reassigned to the new area (will be culled). 
+- Type: bool
+- Default: true
