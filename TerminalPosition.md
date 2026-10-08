@@ -21,7 +21,8 @@ Rudimentary module to reposition terminals.
         "z": 0
       },
       "RepositionCover": false,
-      "HideCover": false
+      "HideCover": false,
+      "ReassignSpawnNode": true
     }
   ]
 }
@@ -54,7 +55,8 @@ Starts at 0. By default it is 4294967295 to indicate that there are no instances
 - Default: 4294967295 (uint.MaxValue)
 
 **Position/Rotation**\
-If not zero, override the location of the terminal. (Note: if you try to reposition the terminal into a different area than the one that it spawned in, it will be culled and invisible. For now, make sure you only reposition the terminal within its current spawn area.)
+If not zero, override the location of the terminal. 
+- Type: Vector3
 
 **RepositionCover**\
 If the terminal spawned with a cover, reposition the cover as well. Example: the mining or service cover.
@@ -65,3 +67,9 @@ If the terminal spawned with a cover, reposition the cover as well. Example: the
 If the terminal spawned with a cover, disable the cover GameObjects.
 - Type: bool
 - Default: false
+
+**ReassignSpawnNode**\
+If true, if the terminal is positioned outside of its original spawn area, set the parent transform and spawn node to the area at the new position. This will make the terminal become visible and not cull while in its new area. Listing, querying, and pinging the terminal will properly reflect the new area and position. (You can move the terminal into another zone, but it is not recommended.)\
+Note: if the terminal spawned with a cover, the cover GameObjects will *not* be reassigned to the new area (will be culled). 
+- Type: bool
+- Default: true
